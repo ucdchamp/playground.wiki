@@ -1,2 +1,2 @@
-file/dir cleaner [win/linux/mac]
-logfile collector [linux]
+* file/dir cleaner [win/linux/mac]
+* logfile collector [linux]
