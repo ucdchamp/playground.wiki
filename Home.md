@@ -1,1 +1,1 @@
-Welcome to the utilities wiki!
+Welcome to the playground wiki!
